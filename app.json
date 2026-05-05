@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Finley - Ocean Tutor",
+    "slug": "finley-ocean-tutor",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A1628"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.finley.oceantutor",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Finley needs your microphone to hear your answers!"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A1628"
+      },
+      "package": "com.finley.oceantutor",
+      "permissions": ["RECORD_AUDIO"]
+    },
+    "plugins": [
+      ["expo-av", { "microphonePermission": "Finley needs your microphone to hear your answers!" }]
+    ]
+  }
+}
